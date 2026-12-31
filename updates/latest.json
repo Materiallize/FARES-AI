@@ -1,0 +1,4 @@
+{
+ "update": "{\n \"product\": \"FARES AI\",\n \"version\": \"0.9.0\",\n \"size\": 32009046,\n \"sha256\": \"c91abdc30baa2246c6479cb7cd2c1e383a162663cff891ee44116db2909809aa\"\n}",
+ "signature": "b74f4e71bfe060b00ad8c182ae7e3af85da48fb9eab591ce4aa509ccf9e249ee5cb10b38a675225a8e42ba1690df960e1917e23c18178c4c12f2bc8d9439ef04"
+}
